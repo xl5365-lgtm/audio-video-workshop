@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Audio &amp; Video Workshop</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.6;
+      color: #1a1a1a;
+    }
+    section {
+      margin-bottom: 2.5rem;
+      padding: 1.25rem;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    video, audio {
+      width: 100%;
+      max-width: 640px;
+      display: block;
+      margin: 1rem 0;
+    }
+    .credit {
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HTML5 Audio &amp; Video Workshop</h1>
+    <p>Practice compressing local video with HandBrake and embedding native web media.</p>
+  </header>
+
+  <main>
+    <!-- VIDEO SECTION -->
+    <section>
+      <h2>1. Compressed Phone Video</h2>
+      <p>A short phone video compressed with HandBrake.</p>
+      <video width="640" controls preload="metadata">
+        <source src="video/my-video.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+    </section>
+
+    <!-- AUDIO SECTION -->
+    <section>
+      <h2>2. Freesound Audio Clip</h2>
+      <audio controls preload="metadata">
+        <source src="audio/my-audio.wav" type="audio/wav">
+        Your browser does not support HTML5 audio.
+      </audio>
+      <p class="credit">Sound: <a href="https://freesound.org/people/GioMilko/sounds/344211/">C Major 9 Bossa Nova Guitar</a> by GioMilko via Freesound.org (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+    </section>
+  </main>
+
+</body>
+</html>

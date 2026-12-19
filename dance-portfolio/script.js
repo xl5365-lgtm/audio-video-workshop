@@ -1,4 +1,3 @@
-// AI use: ChatGPT drafted and simplified the dance club button using DOM and classList methods from class.
 const teachingButton = document.querySelector("#teaching-button");
 const teachingNote = document.querySelector("#teaching-note");
 

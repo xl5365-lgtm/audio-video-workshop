@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Linda Lu’s dance portfolio, from Chinese traditional dance and jazz to teaching and leading a school dance club.">
+  <title>Linda Lu | Dance Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- AI use: ChatGPT drafted the homepage HTML and first-person starter copy and simplified the markup after reviewing the Responsive Design assignment. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Linda Lu, home">LL<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="performances.html">Performances</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Dance portfolio</p>
+        <h1 id="home-title">Linda Lu</h1>
+        <p class="hero-intro">I started learning Chinese traditional dance at three. Since then, dance has taken me from my first classes in Shanghai to jazz, performance, and teaching younger dancers.</p>
+        <a class="primary-link" href="#work">Explore my work</a>
+      </div>
+
+      <figure class="hero-art">
+        <!-- AI use: ChatGPT generated this decorative silk photograph. This is decorative artwork for the homepage draft. -->
+        <img src="assets/silk-640.jpg"
+             srcset="assets/silk-640.jpg 1x, assets/silk-1280.jpg 2x"
+             width="640" height="800"
+             alt="Crimson silk twists through a spotlight against a burgundy backdrop">
+        <figcaption>AI-generated portfolio artwork</figcaption>
+      </figure>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Onstage and in the studio</h2>
+      <div class="work-grid">
+        <section class="work-item" id="performances" aria-labelledby="performance-title">
+          <h3 id="performance-title"><a href="performances.html">Performances</a></h3>
+          <p>Chinese traditional dance is where I began. Later, jazz gave me another way to work with rhythm and movement.</p>
+        </section>
+
+        <section class="work-item" id="teaching" aria-labelledby="teaching-title">
+          <h3 id="teaching-title"><a href="teaching.html">Teaching &amp; leadership</a></h3>
+          <p>I founded a dance club at school and taught younger children how to dance.</p>
+          <button class="text-button" id="teaching-button" type="button" aria-expanded="false" aria-controls="teaching-note" hidden>Read more about my dance club</button>
+          <p id="teaching-note">Starting the club gave me a place to share dance at school. Teaching younger children gave me a chance to pass on something I had been learning since I was their age.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Linda Lu</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
